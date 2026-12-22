@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sharma General Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                🛒 Sharma Store
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#products">Products</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <a href="#cart" class="cart-icon">
+                🛒 <span id="cartCount">0</span>
+            </a>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+        </nav>
+
+
+        <!-- ================= HERO ================= -->
+
+        <div class="hero" id="home">
+
+            <h1>
+                Sharma General Store
+            </h1>
+
+            <p>
+                Your Trusted Store for Everyday Needs
+            </p>
+
+            <a href="#products" class="shop-btn">
+                Shop Now
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SHOP IMAGE ================= -->
+
+    <section class="shop-image">
+
+        <img
+            src="https://i.ibb.co/p6mgf4RC/franki-chamaki-ifvp-yx-Zu-YQ-unsplash.jpg"
+            alt="Sharma General Store">
+
+    </section>
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products" id="products">
+
+        <h2>
+            Our Products
+        </h2>
+
+
+        <!-- SEARCH -->
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="🔎 Search product..."
+        >
+
+
+        <!-- PRODUCT CONTAINER -->
+
+        <div class="product-container">
+
+
+            <!-- RICE -->
+
+            <div class="product-card">
+
+                <span class="category">
+                    Grocery
+                </span>
+
+                <img
+                    src="https://i.ibb.co/Txm06hX9/top-view-raw-rice-inside-plate-dark-desk.jpg"
+                    alt="Rice">
+
+                <h3>
+                    Rice
+                </h3>
+
+                <p class="price">
+                    ₹60 / kg
+                </p>
+
+                <button
+                    class="add-btn"
+                    data-name="Rice"
+                    data-price="60">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+
+            <!-- COLD DRINK -->
+
+            <div class="product-card">
+
+                <span class="category">
+                    Beverages
+                </span>
+
+                <img
+                    src="https://i.ibb.co/SXLdPMqk/Screenshot-2026-09-06-144934.png"
+                    alt="Cold Drink">
+
+                <h3>
+                    Cold Drink
+                </h3>
+
+                <p class="price">
+                    ₹40
+                </p>
+
+                <button
+                    class="add-btn"
+                    data-name="Cold Drink"
+                    data-price="40">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+
+            <!-- SOAP -->
+
+            <div class="product-card">
+
+                <span class="category">
+                    Personal Care
+                </span>
+
+                <img
+                    src="https://i.ibb.co/bjKw3Mwr/photo-jpeg.jpg"
+                    alt="Soap">
+
+                <h3>
+                    Soap
+                </h3>
+
+                <p class="price">
+                    ₹35
+                </p>
+
+                <button
+                    class="add-btn"
+                    data-name="Soap"
+                    data-price="35">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CART ================= -->
+
+    <section class="cart-section" id="cart">
+
+        <h2>
+            🛒 Your Cart
+        </h2>
+
+
+        <div id="cartItems">
+
+            <p class="empty-cart">
+                Your cart is empty
+            </p>
+
+        </div>
+
+
+        <div class="cart-bottom">
+
+            <h3>
+                Total:
+                ₹<span id="cartTotal">0</span>
+            </h3>
+
+
+            <button id="orderBtn">
+
+                📱 Place Order on WhatsApp
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about" id="about">
+
+        <h2>
+            About Us
+        </h2>
+
+        <p>
+            Welcome to Sharma General Store.
+            We provide groceries, beverages and
+            everyday personal care products at
+            affordable prices.
+        </p>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="contact" id="contact">
+
+        <h2>
+            Contact Us
+        </h2>
+
+        <p>
+            📞 Phone: 7903826206
+        </p>
+
+        <p>
+            📍 Address: Nawada Ben, Bhojpuir ; near PNB Bank 
+        </p>
+
+        <p>
+            🕒 Open: 8:00 AM - 9:00 PM
+        </p>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 Sharma General Store
+        </p>
+
+        <p>
+            Made with ❤️
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
